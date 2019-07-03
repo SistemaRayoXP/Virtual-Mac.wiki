@@ -54,14 +54,17 @@ Rewritten many parts of the "New Mac Wizard", code now is a bit more organized. 
 
 From here comes a big development gap, which was because at this point I had entered the school, so had no time to continue coding a lot the app.
 
-Also at this point there's not a lot of advance in the app for the goals, but now it's almost ready to create config files. The goal of creating is at 70% at this point.
+Also at this point there's not a lot of advance in the app for the goals, but now it's almost ready to create config files. The goal of creating is 70% at this point.
 
 The personalization goal is also at 70% in this release.
 ### 0.5.1
-Updated the code to VS2008. App now can launch emulators, but it does in a weird way, so the goal is at a 60% in this version.
+Updated the code to VS2008. App now can launch emulators, but it does in a weird way, so that goal is at a 60% in this version.
 
 The way it launches SheepShaver deletes the prefs file, not recommended to be used with customised files
 ### 0.5.2
-Still in development.
+Now the app can read the Basilisk II config file, and load it into a configuration dialogue.
 
-Now the app can read the Basilisk II config file, and load it into a configuration dialogue
+### 0.6.0
+Honestly I forgot what changes were made in this version.
+### 0.6.1
+Now NET 4.0 is required to run this app. Also VS2010 is required.
