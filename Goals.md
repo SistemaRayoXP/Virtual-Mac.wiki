@@ -1,6 +1,7 @@
 ## Goals
 The goals of the project, so you can understand where we want to be.
 Note that goals are ordered by importance order, being first the primary goals, and last the secondary goals.
+
 *Basilisk, SheepShaver, PearPC and QEMU = (BSPQ
 1. Be able to open, edit, modify and create:
 * Basilisk II-compatible config files.
